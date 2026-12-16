@@ -2,6 +2,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 // Save the Oversalted Soup entry: numbered steps, ordinary kitchen items,
 // real amounts and times, under 120 words, no brands and no links.
+// Revision: guests arrive in 20 minutes, so steps are timed to fit:
+// 10-minute simmer, 2-minute rebalance, 5-minute rest = 17 minutes total.
 const LINES = [
   "Principle: only dilution truly lowers salt; acid and sweetness just rebalance flavour.",
   "1. For 2 litres soup, ladle out 700 ml and set aside.",
